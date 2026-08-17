@@ -244,3 +244,5 @@ Ainda na aula 1, você vai instalar a extensão **React Developer Tools** ([Chro
 Com o projeto rodando, abra a aba **Components** e clique em um card do feed. Você vai ver as props do `PostCard` preenchidas — e vai entender esse projeto muito mais rápido do que lendo arquivo por arquivo.
 
 **Bons treinos. Bora codar. 🏃‍♀️💨**
+#   r u n n e r - c i r c l e - a u l a - 1  
+ 
