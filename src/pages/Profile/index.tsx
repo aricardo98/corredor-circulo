@@ -33,7 +33,7 @@ function Profile() {
             avatarSrc="https://i.pravatar.cc/96?img=68"
             likes={5}
             comments={2}
-            description="Hoje dei meu mÃ­nimo e esse foi meu mÃ¡ximo! kkkk"
+            description="Hoje dei meu máximo e esse foi meu mínimo! kkkk"
           />
         ))}
       </PostsGrid>
